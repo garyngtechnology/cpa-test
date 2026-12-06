@@ -1,0 +1,1552 @@
+{
+  "schemaVersion": "cpa-runtime-bank/2",
+  "bankId": "cpa-new-vocabulary-lesson-15",
+  "bankVersion": "0.1-l15.r1",
+  "sourceRevision": "new-photos-2026-12-06",
+  "enabledForProduction": false,
+  "authoritativeTeacherKey": false,
+  "availableQuestionCount": 42,
+  "courses": [
+    {
+      "key": "lesson:15:「兩彈」元勳鄧稼先",
+      "number": "15",
+      "title": "「兩彈」元勳鄧稼先",
+      "conflict": false,
+      "refs": [
+        {
+          "namespace": "numeric-vocabulary",
+          "number": "15",
+          "title": "「兩彈」元勳鄧稼先"
+        }
+      ]
+    }
+  ],
+  "sourceCatalog": [
+    {
+      "id": "vocab-new-l15"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "new-lex-l15-36cfdaa141af",
+      "hanzi": "元勳",
+      "readings": [
+        {
+          "id": "new-read-l15-042b81ef418e",
+          "syllables": [
+            {
+              "letters": "yuan",
+              "tone": 2
+            },
+            {
+              "letters": "xun",
+              "tone": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-1362978dafe7",
+      "hanzi": "莊稼",
+      "readings": [
+        {
+          "id": "new-read-l15-32d370427ff5",
+          "syllables": [
+            {
+              "letters": "zhuang",
+              "tone": 1
+            },
+            {
+              "letters": "jia",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-863f54f358ad",
+      "hanzi": "寥寥無幾",
+      "readings": [
+        {
+          "id": "new-read-l15-fd62fb5b05f1",
+          "syllables": [
+            {
+              "letters": "liao",
+              "tone": 2
+            },
+            {
+              "letters": "liao",
+              "tone": 2
+            },
+            {
+              "letters": "wu",
+              "tone": 2
+            },
+            {
+              "letters": "ji",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-ad3b12ac6b58",
+      "hanzi": "高粱",
+      "readings": [
+        {
+          "id": "new-read-l15-fb0a42d9fb96",
+          "syllables": [
+            {
+              "letters": "gao",
+              "tone": 1
+            },
+            {
+              "letters": "liang",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-8391ad3f6caf",
+      "hanzi": "浩瀚",
+      "readings": [
+        {
+          "id": "new-read-l15-315418508587",
+          "syllables": [
+            {
+              "letters": "hao",
+              "tone": 4
+            },
+            {
+              "letters": "han",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-bf42986ae678",
+      "hanzi": "智慧",
+      "readings": [
+        {
+          "id": "new-read-l15-28be65157638",
+          "syllables": [
+            {
+              "letters": "zhi",
+              "tone": 4
+            },
+            {
+              "letters": "hui",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-105c10162ac4",
+      "hanzi": "妥善",
+      "readings": [
+        {
+          "id": "new-read-l15-4e6f1c481b90",
+          "syllables": [
+            {
+              "letters": "tuo",
+              "tone": 3
+            },
+            {
+              "letters": "shan",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-d88985bc2413",
+      "hanzi": "暈倒",
+      "readings": [
+        {
+          "id": "new-read-l15-2038a1b30cfd",
+          "syllables": [
+            {
+              "letters": "yun",
+              "tone": 1
+            },
+            {
+              "letters": "dao",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-ceafe71b52eb",
+      "hanzi": "攙扶",
+      "readings": [
+        {
+          "id": "new-read-l15-98bb49c2e60e",
+          "syllables": [
+            {
+              "letters": "chan",
+              "tone": 1
+            },
+            {
+              "letters": "fu",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-17ce405fc7d6",
+      "hanzi": "模型",
+      "readings": [
+        {
+          "id": "new-read-l15-8d3aa186a026",
+          "syllables": [
+            {
+              "letters": "mo",
+              "tone": 2
+            },
+            {
+              "letters": "xing",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-b8ec6aba5a28",
+      "hanzi": "勾畫",
+      "readings": [
+        {
+          "id": "new-read-l15-de63b8d53b5e",
+          "syllables": [
+            {
+              "letters": "gou",
+              "tone": 1
+            },
+            {
+              "letters": "hua",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-a800235d5eaa",
+      "hanzi": "關鍵",
+      "readings": [
+        {
+          "id": "new-read-l15-b000ac7c35af",
+          "syllables": [
+            {
+              "letters": "guan",
+              "tone": 1
+            },
+            {
+              "letters": "jian",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-b6258c6b63b7",
+      "hanzi": "扎扎實實",
+      "readings": [
+        {
+          "id": "new-read-l15-ee8678a4f488",
+          "syllables": [
+            {
+              "letters": "zha",
+              "tone": 1
+            },
+            {
+              "letters": "zha",
+              "tone": 1
+            },
+            {
+              "letters": "shi",
+              "tone": 2
+            },
+            {
+              "letters": "shi",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-d9f26092c02b",
+      "hanzi": "水落石出",
+      "readings": [
+        {
+          "id": "new-read-l15-21d6eb0d5d15",
+          "syllables": [
+            {
+              "letters": "shui",
+              "tone": 3
+            },
+            {
+              "letters": "luo",
+              "tone": 4
+            },
+            {
+              "letters": "shi",
+              "tone": 2
+            },
+            {
+              "letters": "chu",
+              "tone": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-676e03690b5f",
+      "hanzi": "欺凌",
+      "readings": [
+        {
+          "id": "new-read-l15-33d1aae0065e",
+          "syllables": [
+            {
+              "letters": "qi",
+              "tone": 1
+            },
+            {
+              "letters": "ling",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-7780e52cd520",
+      "hanzi": "汗馬功勞",
+      "readings": [
+        {
+          "id": "new-read-l15-6d877c1cb8c2",
+          "syllables": [
+            {
+              "letters": "han",
+              "tone": 4
+            },
+            {
+              "letters": "ma",
+              "tone": 3
+            },
+            {
+              "letters": "gong",
+              "tone": 1
+            },
+            {
+              "letters": "lao",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-adf0aaec6b11",
+      "hanzi": "風塵僕僕",
+      "readings": [
+        {
+          "id": "new-read-l15-c131cd5f7f39",
+          "syllables": [
+            {
+              "letters": "feng",
+              "tone": 1
+            },
+            {
+              "letters": "chen",
+              "tone": 2
+            },
+            {
+              "letters": "pu",
+              "tone": 2
+            },
+            {
+              "letters": "pu",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-dcf703090030",
+      "hanzi": "四處奔波",
+      "readings": [
+        {
+          "id": "new-read-l15-52b1da428456",
+          "syllables": [
+            {
+              "letters": "si",
+              "tone": 4
+            },
+            {
+              "letters": "chu",
+              "tone": 4
+            },
+            {
+              "letters": "ben",
+              "tone": 1
+            },
+            {
+              "letters": "bo",
+              "tone": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-6d228c742905",
+      "hanzi": "風餐露宿",
+      "readings": [
+        {
+          "id": "new-read-l15-c84cfb680aa6",
+          "syllables": [
+            {
+              "letters": "feng",
+              "tone": 1
+            },
+            {
+              "letters": "can",
+              "tone": 1
+            },
+            {
+              "letters": "lu",
+              "tone": 4
+            },
+            {
+              "letters": "su",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-80e9d8f4a7b5",
+      "hanzi": "風刀霜劍",
+      "readings": [
+        {
+          "id": "new-read-l15-571fadb24983",
+          "syllables": [
+            {
+              "letters": "feng",
+              "tone": 1
+            },
+            {
+              "letters": "dao",
+              "tone": 1
+            },
+            {
+              "letters": "shuang",
+              "tone": 1
+            },
+            {
+              "letters": "jian",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l15-848f6e15cd33",
+      "hanzi": "千軍萬馬",
+      "readings": [
+        {
+          "id": "new-read-l15-b8d4f1542338",
+          "syllables": [
+            {
+              "letters": "qian",
+              "tone": 1
+            },
+            {
+              "letters": "jun",
+              "tone": 1
+            },
+            {
+              "letters": "wan",
+              "tone": 4
+            },
+            {
+              "letters": "ma",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "materials": [],
+  "questions": [
+    {
+      "id": "new-vp-l15-a03eba2e9bc7",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-36cfdaa141af",
+      "readingId": "new-read-l15-042b81ef418e",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-a03eba2e9bc7",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "1",
+            "anchor": "元勳"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-a9e4db6d91c8",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-1362978dafe7",
+      "readingId": "new-read-l15-32d370427ff5",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          6,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-a9e4db6d91c8",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "2",
+            "anchor": "莊稼"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-219bc9e8a223",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-863f54f358ad",
+      "readingId": "new-read-l15-fd62fb5b05f1",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          4,
+          4,
+          2,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-219bc9e8a223",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "3",
+            "anchor": "寥寥無幾"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-d0715e6c1d80",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-ad3b12ac6b58",
+      "readingId": "new-read-l15-fb0a42d9fb96",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          5
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-d0715e6c1d80",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "4",
+            "anchor": "高粱"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-f183de01121c",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-8391ad3f6caf",
+      "readingId": "new-read-l15-315418508587",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-f183de01121c",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "5",
+            "anchor": "浩瀚"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-f911c495dd45",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-bf42986ae678",
+      "readingId": "new-read-l15-28be65157638",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-f911c495dd45",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "6",
+            "anchor": "智慧"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-22cb3e0fbabd",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-105c10162ac4",
+      "readingId": "new-read-l15-4e6f1c481b90",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-22cb3e0fbabd",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "7",
+            "anchor": "妥善"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-34fb75657c55",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-d88985bc2413",
+      "readingId": "new-read-l15-2038a1b30cfd",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-34fb75657c55",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "8",
+            "anchor": "暈倒"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-01b49c96d911",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-ceafe71b52eb",
+      "readingId": "new-read-l15-98bb49c2e60e",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-01b49c96d911",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "9",
+            "anchor": "攙扶"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-9c0aa0c328cc",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-17ce405fc7d6",
+      "readingId": "new-read-l15-8d3aa186a026",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          2,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-9c0aa0c328cc",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "10",
+            "anchor": "模型"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-5f77c077c6b0",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-b8ec6aba5a28",
+      "readingId": "new-read-l15-de63b8d53b5e",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-5f77c077c6b0",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "11",
+            "anchor": "勾畫"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-3f1c79c141f6",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-a800235d5eaa",
+      "readingId": "new-read-l15-b000ac7c35af",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-3f1c79c141f6",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "12",
+            "anchor": "關鍵"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-a10fcfb63a47",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-b6258c6b63b7",
+      "readingId": "new-read-l15-ee8678a4f488",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-a10fcfb63a47",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "13",
+            "anchor": "扎扎實實"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-71e9e6c792f5",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-d9f26092c02b",
+      "readingId": "new-read-l15-21d6eb0d5d15",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          4,
+          3,
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-71e9e6c792f5",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "14",
+            "anchor": "水落石出"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-ca6dba8edf8b",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-676e03690b5f",
+      "readingId": "new-read-l15-33d1aae0065e",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          2,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-ca6dba8edf8b",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "15",
+            "anchor": "欺凌"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-25448320534d",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-7780e52cd520",
+      "readingId": "new-read-l15-6d877c1cb8c2",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          3,
+          2,
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-25448320534d",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "16",
+            "anchor": "汗馬功勞"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-c1ab976ffea2",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-adf0aaec6b11",
+      "readingId": "new-read-l15-c131cd5f7f39",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          4,
+          4,
+          2,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-c1ab976ffea2",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "17",
+            "anchor": "風塵僕僕"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-3289c1a80103",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-dcf703090030",
+      "readingId": "new-read-l15-52b1da428456",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          2,
+          3,
+          3,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-3289c1a80103",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "18",
+            "anchor": "四處奔波"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-69b15aa0f01a",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-6d228c742905",
+      "readingId": "new-read-l15-c84cfb680aa6",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          4,
+          3,
+          2,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-69b15aa0f01a",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "19",
+            "anchor": "風餐露宿"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-b5503782ceba",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-80e9d8f4a7b5",
+      "readingId": "new-read-l15-571fadb24983",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          4,
+          3,
+          6,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-b5503782ceba",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "20",
+            "anchor": "風刀霜劍"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l15-554d09e172b9",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:15:「兩彈」元勳鄧稼先"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l15-848f6e15cd33",
+      "readingId": "new-read-l15-b8d4f1542338",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          4,
+          3,
+          3,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l15-554d09e172b9",
+        "sourceIds": [
+          "vocab-new-l15"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l15",
+            "section": "字詞及普通話拼音",
+            "questionNo": "21",
+            "anchor": "千軍萬馬"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    }
+  ]
+}

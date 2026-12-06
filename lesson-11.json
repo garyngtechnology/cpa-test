@@ -1,0 +1,442 @@
+{
+  "schemaVersion": "cpa-runtime-bank/2",
+  "bankId": "cpa-new-vocabulary-lesson-11",
+  "bankVersion": "0.1-l11.r1",
+  "sourceRevision": "new-photos-2026-12-06",
+  "enabledForProduction": false,
+  "authoritativeTeacherKey": false,
+  "availableQuestionCount": 12,
+  "courses": [
+    {
+      "key": "lesson:11:清平樂·村居",
+      "number": "11",
+      "title": "清平樂·村居",
+      "conflict": false,
+      "refs": [
+        {
+          "namespace": "numeric-vocabulary",
+          "number": "11",
+          "title": "清平樂·村居"
+        }
+      ]
+    }
+  ],
+  "sourceCatalog": [
+    {
+      "id": "vocab-new-l11"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "new-lex-l11-bf41a186cf5c",
+      "hanzi": "明媚",
+      "readings": [
+        {
+          "id": "new-read-l11-72123387806c",
+          "syllables": [
+            {
+              "letters": "ming",
+              "tone": 2
+            },
+            {
+              "letters": "mei",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l11-e5c3465b6fa6",
+      "hanzi": "鋤草",
+      "readings": [
+        {
+          "id": "new-read-l11-28b466f0b15f",
+          "syllables": [
+            {
+              "letters": "chu",
+              "tone": 2
+            },
+            {
+              "letters": "cao",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l11-005f5710a13f",
+      "hanzi": "無賴",
+      "readings": [
+        {
+          "id": "new-read-l11-03d40b392036",
+          "syllables": [
+            {
+              "letters": "wu",
+              "tone": 2
+            },
+            {
+              "letters": "lai",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l11-eb60ef53c8d1",
+      "hanzi": "茅簷",
+      "readings": [
+        {
+          "id": "new-read-l11-0dacad9158a8",
+          "syllables": [
+            {
+              "letters": "mao",
+              "tone": 2
+            },
+            {
+              "letters": "yan",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l11-531af4e6d92b",
+      "hanzi": "翁媼",
+      "readings": [
+        {
+          "id": "new-read-l11-55699e627ef4",
+          "syllables": [
+            {
+              "letters": "weng",
+              "tone": 1
+            },
+            {
+              "letters": "ao",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l11-4f571a2856fc",
+      "hanzi": "蓮蓬",
+      "readings": [
+        {
+          "id": "new-read-l11-6c9f46277aa0",
+          "syllables": [
+            {
+              "letters": "lian",
+              "tone": 2
+            },
+            {
+              "letters": "peng",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "materials": [],
+  "questions": [
+    {
+      "id": "new-vp-l11-6f156b2d81a4",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:11:清平樂·村居"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l11-bf41a186cf5c",
+      "readingId": "new-read-l11-72123387806c",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l11-6f156b2d81a4",
+        "sourceIds": [
+          "vocab-new-l11"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l11",
+            "section": "字詞及普通話拼音",
+            "questionNo": "1",
+            "anchor": "明媚"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l11-24cb6f76bbf5",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:11:清平樂·村居"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l11-e5c3465b6fa6",
+      "readingId": "new-read-l11-28b466f0b15f",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l11-24cb6f76bbf5",
+        "sourceIds": [
+          "vocab-new-l11"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l11",
+            "section": "字詞及普通話拼音",
+            "questionNo": "2",
+            "anchor": "鋤草"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l11-c7e11677f665",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:11:清平樂·村居"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l11-005f5710a13f",
+      "readingId": "new-read-l11-03d40b392036",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          2,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l11-c7e11677f665",
+        "sourceIds": [
+          "vocab-new-l11"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l11",
+            "section": "字詞及普通話拼音",
+            "questionNo": "3",
+            "anchor": "無賴"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l11-6dd731e68a8e",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:11:清平樂·村居"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l11-eb60ef53c8d1",
+      "readingId": "new-read-l11-0dacad9158a8",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l11-6dd731e68a8e",
+        "sourceIds": [
+          "vocab-new-l11"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l11",
+            "section": "字詞及普通話拼音",
+            "questionNo": "4",
+            "anchor": "茅簷"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l11-61e945274f1d",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:11:清平樂·村居"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l11-531af4e6d92b",
+      "readingId": "new-read-l11-55699e627ef4",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l11-61e945274f1d",
+        "sourceIds": [
+          "vocab-new-l11"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l11",
+            "section": "字詞及普通話拼音",
+            "questionNo": "5",
+            "anchor": "翁媼"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l11-b54dd59efb63",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:11:清平樂·村居"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l11-4f571a2856fc",
+      "readingId": "new-read-l11-6c9f46277aa0",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l11-b54dd59efb63",
+        "sourceIds": [
+          "vocab-new-l11"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l11",
+            "section": "字詞及普通話拼音",
+            "questionNo": "6",
+            "anchor": "蓮蓬"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    }
+  ]
+}

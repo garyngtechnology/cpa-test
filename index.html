@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#23685a">
+  <title>CPA 中文練習</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/cpa.css">
+  <script defer src="assets/cpa-core.js"></script>
+  <script defer src="assets/cpa-schema.js"></script>
+  <script defer src="assets/cpa-r2-adapter.js"></script>
+  <script defer src="assets/cpa-loader.js"></script>
+  <script defer src="assets/cpa-app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <a class="brand" href="#home" id="brand-home" aria-label="返回中文練習首頁"><span class="brand-mark" aria-hidden="true">字</span><span><strong>中文練習</strong><small>CHINESE PRACTICE APP</small></span></a>
+      <button id="home-button" class="button quiet" type="button" hidden>回首頁</button>
+    </header>
+    <aside class="bank-notice" aria-label="題庫狀態"><strong id="bank-status" role="status">正在載入題庫…</strong><pre id="bank-error" hidden></pre><button id="reload-bank" class="button quiet" type="button" hidden>重新載入</button></aside>
+    <div id="screen" aria-live="off"></div>
+    <footer><button id="version-button" type="button" class="version-link" hidden>版本資訊</button></footer>
+    <noscript>此練習需要啟用 JavaScript。</noscript>
+  </main>
+</body>
+</html>

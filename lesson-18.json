@@ -1,0 +1,442 @@
+{
+  "schemaVersion": "cpa-runtime-bank/2",
+  "bankId": "cpa-new-vocabulary-lesson-18",
+  "bankVersion": "0.1-l18.r1",
+  "sourceRevision": "new-photos-2026-12-06",
+  "enabledForProduction": false,
+  "authoritativeTeacherKey": false,
+  "availableQuestionCount": 12,
+  "courses": [
+    {
+      "key": "lesson:18:這片土地是神聖的",
+      "number": "18",
+      "title": "這片土地是神聖的",
+      "conflict": false,
+      "refs": [
+        {
+          "namespace": "numeric-vocabulary",
+          "number": "18",
+          "title": "這片土地是神聖的"
+        }
+      ]
+    }
+  ],
+  "sourceCatalog": [
+    {
+      "id": "vocab-new-l18"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "new-lex-l18-b6bd015c2d84",
+      "hanzi": "潺潺",
+      "readings": [
+        {
+          "id": "new-read-l18-a7646faba955",
+          "syllables": [
+            {
+              "letters": "chan",
+              "tone": 2
+            },
+            {
+              "letters": "chan",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l18-bbc77de799dd",
+      "hanzi": "眷戀",
+      "readings": [
+        {
+          "id": "new-read-l18-b7d7090f60ef",
+          "syllables": [
+            {
+              "letters": "juan",
+              "tone": 4
+            },
+            {
+              "letters": "lian",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l18-0c390d021e36",
+      "hanzi": "聖潔",
+      "readings": [
+        {
+          "id": "new-read-l18-0ba526f1f1d5",
+          "syllables": [
+            {
+              "letters": "sheng",
+              "tone": 4
+            },
+            {
+              "letters": "jie",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l18-31d3d3b191bf",
+      "hanzi": "善待",
+      "readings": [
+        {
+          "id": "new-read-l18-09d541f806b0",
+          "syllables": [
+            {
+              "letters": "shan",
+              "tone": 4
+            },
+            {
+              "letters": "dai",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l18-398fb855cb0d",
+      "hanzi": "照顧",
+      "readings": [
+        {
+          "id": "new-read-l18-e6672f0ff202",
+          "syllables": [
+            {
+              "letters": "zhao",
+              "tone": 4
+            },
+            {
+              "letters": "gu",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l18-97a48093dc7c",
+      "hanzi": "寶貴",
+      "readings": [
+        {
+          "id": "new-read-l18-6ca695f23f8f",
+          "syllables": [
+            {
+              "letters": "bao",
+              "tone": 3
+            },
+            {
+              "letters": "gui",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "materials": [],
+  "questions": [
+    {
+      "id": "new-vp-l18-f1f24fd5ed90",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:18:這片土地是神聖的"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l18-b6bd015c2d84",
+      "readingId": "new-read-l18-a7646faba955",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l18-f1f24fd5ed90",
+        "sourceIds": [
+          "vocab-new-l18"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l18",
+            "section": "字詞及普通話拼音",
+            "questionNo": "1",
+            "anchor": "潺潺"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l18-59a0f5e1ead2",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:18:這片土地是神聖的"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l18-bbc77de799dd",
+      "readingId": "new-read-l18-b7d7090f60ef",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l18-59a0f5e1ead2",
+        "sourceIds": [
+          "vocab-new-l18"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l18",
+            "section": "字詞及普通話拼音",
+            "questionNo": "2",
+            "anchor": "眷戀"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l18-870d44d72274",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:18:這片土地是神聖的"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l18-0c390d021e36",
+      "readingId": "new-read-l18-0ba526f1f1d5",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          5,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l18-870d44d72274",
+        "sourceIds": [
+          "vocab-new-l18"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l18",
+            "section": "字詞及普通話拼音",
+            "questionNo": "3",
+            "anchor": "聖潔"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l18-6e62be81e809",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:18:這片土地是神聖的"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l18-31d3d3b191bf",
+      "readingId": "new-read-l18-09d541f806b0",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l18-6e62be81e809",
+        "sourceIds": [
+          "vocab-new-l18"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l18",
+            "section": "字詞及普通話拼音",
+            "questionNo": "4",
+            "anchor": "善待"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l18-14952912e4c1",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:18:這片土地是神聖的"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l18-398fb855cb0d",
+      "readingId": "new-read-l18-e6672f0ff202",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l18-14952912e4c1",
+        "sourceIds": [
+          "vocab-new-l18"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l18",
+            "section": "字詞及普通話拼音",
+            "questionNo": "5",
+            "anchor": "照顧"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l18-bdd851ee3f99",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:18:這片土地是神聖的"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l18-97a48093dc7c",
+      "readingId": "new-read-l18-6ca695f23f8f",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l18-bdd851ee3f99",
+        "sourceIds": [
+          "vocab-new-l18"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l18",
+            "section": "字詞及普通話拼音",
+            "questionNo": "6",
+            "anchor": "寶貴"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    }
+  ]
+}

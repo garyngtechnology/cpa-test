@@ -1,0 +1,1026 @@
+{
+  "schemaVersion": "cpa-runtime-bank/2",
+  "bankId": "cpa-new-vocabulary-lesson-16",
+  "bankVersion": "0.1-l16.r1",
+  "sourceRevision": "new-photos-2026-12-06",
+  "enabledForProduction": false,
+  "authoritativeTeacherKey": false,
+  "availableQuestionCount": 28,
+  "courses": [
+    {
+      "key": "lesson:16:炸藥工業之父——諾貝爾",
+      "number": "16",
+      "title": "炸藥工業之父——諾貝爾",
+      "conflict": false,
+      "refs": [
+        {
+          "namespace": "numeric-vocabulary",
+          "number": "16",
+          "title": "炸藥工業之父——諾貝爾"
+        }
+      ]
+    }
+  ],
+  "sourceCatalog": [
+    {
+      "id": "vocab-new-l16"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "new-lex-l16-0696edc65ec3",
+      "hanzi": "硝煙",
+      "readings": [
+        {
+          "id": "new-read-l16-0b4bb8b0f2cf",
+          "syllables": [
+            {
+              "letters": "xiao",
+              "tone": 1
+            },
+            {
+              "letters": "yan",
+              "tone": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-04840c82a2e7",
+      "hanzi": "渡輪",
+      "readings": [
+        {
+          "id": "new-read-l16-3c9644b2e3b2",
+          "syllables": [
+            {
+              "letters": "du",
+              "tone": 4
+            },
+            {
+              "letters": "lun",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-95d516612887",
+      "hanzi": "氣餒",
+      "readings": [
+        {
+          "id": "new-read-l16-3accb79efe4a",
+          "syllables": [
+            {
+              "letters": "qi",
+              "tone": 4
+            },
+            {
+              "letters": "nei",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-ac530bb0fbbb",
+      "hanzi": "頒發",
+      "readings": [
+        {
+          "id": "new-read-l16-8274f14bfb2e",
+          "syllables": [
+            {
+              "letters": "ban",
+              "tone": 1
+            },
+            {
+              "letters": "fa",
+              "tone": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-dbeaed6f7526",
+      "hanzi": "爆炸",
+      "readings": [
+        {
+          "id": "new-read-l16-0b53b90ff360",
+          "syllables": [
+            {
+              "letters": "bao",
+              "tone": 4
+            },
+            {
+              "letters": "zha",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-54db2742b603",
+      "hanzi": "威脅",
+      "readings": [
+        {
+          "id": "new-read-l16-0bbca9708953",
+          "syllables": [
+            {
+              "letters": "wei",
+              "tone": 1
+            },
+            {
+              "letters": "xie",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-22aa0cdbeffa",
+      "hanzi": "汗流浹背",
+      "readings": [
+        {
+          "id": "new-read-l16-2f910ba6b6ee",
+          "syllables": [
+            {
+              "letters": "han",
+              "tone": 4
+            },
+            {
+              "letters": "liu",
+              "tone": 2
+            },
+            {
+              "letters": "jia",
+              "tone": 1
+            },
+            {
+              "letters": "bei",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-50aec7b55add",
+      "hanzi": "研製",
+      "readings": [
+        {
+          "id": "new-read-l16-0b74d89bbc95",
+          "syllables": [
+            {
+              "letters": "yan",
+              "tone": 2
+            },
+            {
+              "letters": "zhi",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-a053d24085a3",
+      "hanzi": "移山填海",
+      "readings": [
+        {
+          "id": "new-read-l16-560f3b9dbb03",
+          "syllables": [
+            {
+              "letters": "yi",
+              "tone": 2
+            },
+            {
+              "letters": "shan",
+              "tone": 1
+            },
+            {
+              "letters": "tian",
+              "tone": 2
+            },
+            {
+              "letters": "hai",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-20d727806553",
+      "hanzi": "艱巨",
+      "readings": [
+        {
+          "id": "new-read-l16-38efcc490c0b",
+          "syllables": [
+            {
+              "letters": "jian",
+              "tone": 1
+            },
+            {
+              "letters": "ju",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-4a1566b04c1f",
+      "hanzi": "猛烈",
+      "readings": [
+        {
+          "id": "new-read-l16-e91328619ff9",
+          "syllables": [
+            {
+              "letters": "meng",
+              "tone": 3
+            },
+            {
+              "letters": "lie",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-a147edd7f443",
+      "hanzi": "望而卻步",
+      "readings": [
+        {
+          "id": "new-read-l16-01d47ac428e5",
+          "syllables": [
+            {
+              "letters": "wang",
+              "tone": 4
+            },
+            {
+              "letters": "er",
+              "tone": 2
+            },
+            {
+              "letters": "que",
+              "tone": 4
+            },
+            {
+              "letters": "bu",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-481a974e9153",
+      "hanzi": "犧牲",
+      "readings": [
+        {
+          "id": "new-read-l16-b43f751e77de",
+          "syllables": [
+            {
+              "letters": "xi",
+              "tone": 1
+            },
+            {
+              "letters": "sheng",
+              "tone": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l16-235a27d8555a",
+      "hanzi": "百折不撓",
+      "readings": [
+        {
+          "id": "new-read-l16-0902f2aa30ac",
+          "syllables": [
+            {
+              "letters": "bai",
+              "tone": 3
+            },
+            {
+              "letters": "zhe",
+              "tone": 2
+            },
+            {
+              "letters": "bu",
+              "tone": 4
+            },
+            {
+              "letters": "nao",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "materials": [],
+  "questions": [
+    {
+      "id": "new-vp-l16-1d7b07a1afe6",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-0696edc65ec3",
+      "readingId": "new-read-l16-0b4bb8b0f2cf",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-1d7b07a1afe6",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "1",
+            "anchor": "硝煙"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-399c98183ba0",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-04840c82a2e7",
+      "readingId": "new-read-l16-3c9644b2e3b2",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          2,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-399c98183ba0",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "2",
+            "anchor": "渡輪"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-6bce0e3dc20a",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-95d516612887",
+      "readingId": "new-read-l16-3accb79efe4a",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          2,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-6bce0e3dc20a",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "3",
+            "anchor": "氣餒"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-9fd71c4275f6",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-ac530bb0fbbb",
+      "readingId": "new-read-l16-8274f14bfb2e",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-9fd71c4275f6",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "4",
+            "anchor": "頒發"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-a1dc8a27d6fe",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-dbeaed6f7526",
+      "readingId": "new-read-l16-0b53b90ff360",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-a1dc8a27d6fe",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "5",
+            "anchor": "爆炸"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-5fef3997ab46",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-54db2742b603",
+      "readingId": "new-read-l16-0bbca9708953",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-5fef3997ab46",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "6",
+            "anchor": "威脅"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-bd7d56194c2f",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-22aa0cdbeffa",
+      "readingId": "new-read-l16-2f910ba6b6ee",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-bd7d56194c2f",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "7",
+            "anchor": "汗流浹背"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-6488ede79e1f",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-50aec7b55add",
+      "readingId": "new-read-l16-0b74d89bbc95",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-6488ede79e1f",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "8",
+            "anchor": "研製"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-146e4bf4fe24",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-a053d24085a3",
+      "readingId": "new-read-l16-560f3b9dbb03",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          2,
+          4,
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-146e4bf4fe24",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "9",
+            "anchor": "移山填海"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-d0e78e445f8b",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-20d727806553",
+      "readingId": "new-read-l16-38efcc490c0b",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-d0e78e445f8b",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "10",
+            "anchor": "艱巨"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-d0770afa7357",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-4a1566b04c1f",
+      "readingId": "new-read-l16-e91328619ff9",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-d0770afa7357",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "11",
+            "anchor": "猛烈"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-5f6f62118218",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-a147edd7f443",
+      "readingId": "new-read-l16-01d47ac428e5",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          4,
+          2,
+          3,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-5f6f62118218",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "12",
+            "anchor": "望而卻步"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-edc0bebd2861",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-481a974e9153",
+      "readingId": "new-read-l16-b43f751e77de",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          2,
+          5
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-edc0bebd2861",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "13",
+            "anchor": "犧牲"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l16-218b2714c232",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:16:炸藥工業之父——諾貝爾"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l16-235a27d8555a",
+      "readingId": "new-read-l16-0902f2aa30ac",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          3,
+          3,
+          2,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l16-218b2714c232",
+        "sourceIds": [
+          "vocab-new-l16"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l16",
+            "section": "字詞及普通話拼音",
+            "questionNo": "14",
+            "anchor": "百折不撓"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "cpa-bank-manifest/2",
+  "collectionId": "cpa-phase1b",
+  "collectionVersion": "0.1-r2.extend.1",
+  "enabledForProduction": false,
+  "banks": [
+    {
+      "bankId": "cpa-phase1b",
+      "title": "原有第 1–12 課題庫",
+      "role": "base",
+      "bankSchemaVersion": "cpa-runtime-bank/2",
+      "bankVersion": "0.1-r2.1",
+      "bankFile": "cpa-bank.json",
+      "sha256": "1a68fd7520be0d44d9f5e8dfb69cc12861369e48337e809dc0963143b58c77a5",
+      "availableQuestionCount": 441
+    },
+    {
+      "bankId": "cpa-new-vocabulary-lesson-11",
+      "title": "第 11 課 · 清平樂·村居",
+      "role": "extension",
+      "bankSchemaVersion": "cpa-runtime-bank/2",
+      "bankVersion": "0.1-l11.r1",
+      "bankFile": "lesson-11.json",
+      "sha256": "d936b7fbdf3190b5bd2bbb3f290ee7fe1a187a8ef4fa9f5f8831297ddc3d6522",
+      "availableQuestionCount": 12
+    },
+    {
+      "bankId": "cpa-new-vocabulary-lesson-12",
+      "title": "第 12 課 · 長相思",
+      "role": "extension",
+      "bankSchemaVersion": "cpa-runtime-bank/2",
+      "bankVersion": "0.1-l12.r1",
+      "bankFile": "lesson-12.json",
+      "sha256": "d0276c938dd4e3525da8a56371c80d5bf428e64e65cd59e79b5cd6f72573c24e",
+      "availableQuestionCount": 4
+    },
+    {
+      "bankId": "cpa-new-vocabulary-lesson-13",
+      "title": "第 13 課 · 詹天佑",
+      "role": "extension",
+      "bankSchemaVersion": "cpa-runtime-bank/2",
+      "bankVersion": "0.1-l13.r1",
+      "bankFile": "lesson-13.json",
+      "sha256": "15aba797c157390433fc92aabddd113a918ee6cd516f09b26ddaf7043a8e208a",
+      "availableQuestionCount": 36
+    },
+    {
+      "bankId": "cpa-new-vocabulary-lesson-14",
+      "title": "第 14 課 · 世界雜交水稻之父——袁隆平",
+      "role": "extension",
+      "bankSchemaVersion": "cpa-runtime-bank/2",
+      "bankVersion": "0.1-l14.r1",
+      "bankFile": "lesson-14.json",
+      "sha256": "d8d8cfbf6058235330ba916d44c584b54e47ed276aba414b70efa3be710bffe5",
+      "availableQuestionCount": 38
+    },
+    {
+      "bankId": "cpa-new-vocabulary-lesson-15",
+      "title": "第 15 課 · 「兩彈」元勳鄧稼先",
+      "role": "extension",
+      "bankSchemaVersion": "cpa-runtime-bank/2",
+      "bankVersion": "0.1-l15.r1",
+      "bankFile": "lesson-15.json",
+      "sha256": "d206c2998ceed61b35bc519ef1163f1d302da721535d462dad081a2d08fe6a82",
+      "availableQuestionCount": 42
+    },
+    {
+      "bankId": "cpa-new-vocabulary-lesson-16",
+      "title": "第 16 課 · 炸藥工業之父——諾貝爾",
+      "role": "extension",
+      "bankSchemaVersion": "cpa-runtime-bank/2",
+      "bankVersion": "0.1-l16.r1",
+      "bankFile": "lesson-16.json",
+      "sha256": "2a7e58a5b79fedd2cc5f1020d56f7cf4fbf0661d90392a6446489ed6d10a4b8b",
+      "availableQuestionCount": 28
+    },
+    {
+      "bankId": "cpa-new-vocabulary-lesson-17",
+      "title": "第 17 課 · 每日四問",
+      "role": "extension",
+      "bankSchemaVersion": "cpa-runtime-bank/2",
+      "bankVersion": "0.1-l17.r1",
+      "bankFile": "lesson-17.json",
+      "sha256": "c81bf0a022274ea471c73c30fd57228f4bb3c7144c0530f6296564544c602880",
+      "availableQuestionCount": 8
+    },
+    {
+      "bankId": "cpa-new-vocabulary-lesson-18",
+      "title": "第 18 課 · 這片土地是神聖的",
+      "role": "extension",
+      "bankSchemaVersion": "cpa-runtime-bank/2",
+      "bankVersion": "0.1-l18.r1",
+      "bankFile": "lesson-18.json",
+      "sha256": "8af43033445065f064b88ac2002307c358feaa53cf5a5c86d9e1b7136e7352f7",
+      "availableQuestionCount": 12
+    },
+    {
+      "bankId": "cpa-new-vocabulary-lesson-19",
+      "title": "第 19 課 · 用我們每個人的力量來改變世界",
+      "role": "extension",
+      "bankSchemaVersion": "cpa-runtime-bank/2",
+      "bankVersion": "0.1-l19.r1",
+      "bankFile": "lesson-19.json",
+      "sha256": "968124eda02976fd6b8690d8da3944bc2658bcec33759169b9802ff9de7340b4",
+      "availableQuestionCount": 28
+    },
+    {
+      "bankId": "cpa-new-vocabulary-lesson-20",
+      "title": "第 20 課 · 跨越百年的京張鐵路",
+      "role": "extension",
+      "bankSchemaVersion": "cpa-runtime-bank/2",
+      "bankVersion": "0.1-l20.r1",
+      "bankFile": "lesson-20.json",
+      "sha256": "019c0c70d9ca89f002d1ca393d0f557792b590e5df199f86596655851678bbb6",
+      "availableQuestionCount": 28
+    }
+  ]
+}
