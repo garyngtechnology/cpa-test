@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "cpa-runtime-bank/2",
+  "bankId": "cpa-new-vocabulary-lesson-12",
+  "bankVersion": "0.1-l12.r1",
+  "sourceRevision": "new-photos-2026-12-06",
+  "enabledForProduction": false,
+  "authoritativeTeacherKey": false,
+  "availableQuestionCount": 4,
+  "courses": [
+    {
+      "key": "lesson:12:長相思",
+      "number": "12",
+      "title": "長相思",
+      "conflict": false,
+      "refs": [
+        {
+          "namespace": "numeric-vocabulary",
+          "number": "12",
+          "title": "長相思"
+        }
+      ]
+    }
+  ],
+  "sourceCatalog": [
+    {
+      "id": "vocab-new-l12"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "new-lex-l12-75e1174bfffe",
+      "hanzi": "榆樹",
+      "readings": [
+        {
+          "id": "new-read-l12-7c20e9e10240",
+          "syllables": [
+            {
+              "letters": "yu",
+              "tone": 2
+            },
+            {
+              "letters": "shu",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l12-6f3280e20cd3",
+      "hanzi": "聒噪",
+      "readings": [
+        {
+          "id": "new-read-l12-d480bf7baee9",
+          "syllables": [
+            {
+              "letters": "guo",
+              "tone": 1
+            },
+            {
+              "letters": "zao",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "materials": [],
+  "questions": [
+    {
+      "id": "new-vp-l12-68c5e7c3a049",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:12:長相思"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l12-75e1174bfffe",
+      "readingId": "new-read-l12-7c20e9e10240",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          2,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l12-68c5e7c3a049",
+        "sourceIds": [
+          "vocab-new-l12"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l12",
+            "section": "字詞及普通話拼音",
+            "questionNo": "1",
+            "anchor": "榆樹"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l12-ef88e9c96976",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:12:長相思"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l12-6f3280e20cd3",
+      "readingId": "new-read-l12-d480bf7baee9",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l12-ef88e9c96976",
+        "sourceIds": [
+          "vocab-new-l12"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l12",
+            "section": "字詞及普通話拼音",
+            "questionNo": "2",
+            "anchor": "聒噪"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    }
+  ]
+}

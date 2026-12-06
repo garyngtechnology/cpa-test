@@ -1,0 +1,1006 @@
+{
+  "schemaVersion": "cpa-runtime-bank/2",
+  "bankId": "cpa-new-vocabulary-lesson-20",
+  "bankVersion": "0.1-l20.r1",
+  "sourceRevision": "new-photos-2026-12-06",
+  "enabledForProduction": false,
+  "authoritativeTeacherKey": false,
+  "availableQuestionCount": 28,
+  "courses": [
+    {
+      "key": "lesson:20:跨越百年的京張鐵路",
+      "number": "20",
+      "title": "跨越百年的京張鐵路",
+      "conflict": false,
+      "refs": [
+        {
+          "namespace": "numeric-vocabulary",
+          "number": "20",
+          "title": "跨越百年的京張鐵路"
+        }
+      ]
+    }
+  ],
+  "sourceCatalog": [
+    {
+      "id": "vocab-new-l20"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "new-lex-l20-ca308936370a",
+      "hanzi": "閘機",
+      "readings": [
+        {
+          "id": "new-read-l20-09cc7970a8ab",
+          "syllables": [
+            {
+              "letters": "zha",
+              "tone": 2
+            },
+            {
+              "letters": "ji",
+              "tone": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-338363a8354d",
+      "hanzi": "綜合",
+      "readings": [
+        {
+          "id": "new-read-l20-6c4d71530ae6",
+          "syllables": [
+            {
+              "letters": "zong",
+              "tone": 1
+            },
+            {
+              "letters": "he",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-9efd198a926c",
+      "hanzi": "昌盛",
+      "readings": [
+        {
+          "id": "new-read-l20-ba6fa53358af",
+          "syllables": [
+            {
+              "letters": "chang",
+              "tone": 1
+            },
+            {
+              "letters": "sheng",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-e9c472b1ac37",
+      "hanzi": "賦予",
+      "readings": [
+        {
+          "id": "new-read-l20-e1a652dbc74c",
+          "syllables": [
+            {
+              "letters": "fu",
+              "tone": 4
+            },
+            {
+              "letters": "yu",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-4cc6fbc32a18",
+      "hanzi": "便捷",
+      "readings": [
+        {
+          "id": "new-read-l20-f1244188876f",
+          "syllables": [
+            {
+              "letters": "bian",
+              "tone": 4
+            },
+            {
+              "letters": "jie",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-904599fcfa4c",
+      "hanzi": "共識",
+      "readings": [
+        {
+          "id": "new-read-l20-1652c785c85a",
+          "syllables": [
+            {
+              "letters": "gong",
+              "tone": 4
+            },
+            {
+              "letters": "shi",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-09aa422a7f63",
+      "hanzi": "繁榮昌盛",
+      "readings": [
+        {
+          "id": "new-read-l20-bb4cb3cd3a32",
+          "syllables": [
+            {
+              "letters": "fan",
+              "tone": 2
+            },
+            {
+              "letters": "rong",
+              "tone": 2
+            },
+            {
+              "letters": "chang",
+              "tone": 1
+            },
+            {
+              "letters": "sheng",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-7365282f4e10",
+      "hanzi": "奮勇拼搏",
+      "readings": [
+        {
+          "id": "new-read-l20-f519e9f04a47",
+          "syllables": [
+            {
+              "letters": "fen",
+              "tone": 4
+            },
+            {
+              "letters": "yong",
+              "tone": 3
+            },
+            {
+              "letters": "pin",
+              "tone": 1
+            },
+            {
+              "letters": "bo",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-730a6680e2b9",
+      "hanzi": "控制",
+      "readings": [
+        {
+          "id": "new-read-l20-3bd0d2525018",
+          "syllables": [
+            {
+              "letters": "kong",
+              "tone": 4
+            },
+            {
+              "letters": "zhi",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-7e8c7b1d2c3e",
+      "hanzi": "融合",
+      "readings": [
+        {
+          "id": "new-read-l20-0a7c094c37c1",
+          "syllables": [
+            {
+              "letters": "rong",
+              "tone": 2
+            },
+            {
+              "letters": "he",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-ac2f07c998ac",
+      "hanzi": "駕駛",
+      "readings": [
+        {
+          "id": "new-read-l20-09a3f34cdba5",
+          "syllables": [
+            {
+              "letters": "jia",
+              "tone": 4
+            },
+            {
+              "letters": "shi",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-15aa4af3201d",
+      "hanzi": "快捷",
+      "readings": [
+        {
+          "id": "new-read-l20-0e4dd3815799",
+          "syllables": [
+            {
+              "letters": "kuai",
+              "tone": 4
+            },
+            {
+              "letters": "jie",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-98f742623eab",
+      "hanzi": "論證",
+      "readings": [
+        {
+          "id": "new-read-l20-3f99e02a69c2",
+          "syllables": [
+            {
+              "letters": "lun",
+              "tone": 4
+            },
+            {
+              "letters": "zheng",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l20-46ea32fa4851",
+      "hanzi": "感觸",
+      "readings": [
+        {
+          "id": "new-read-l20-f0101abe920a",
+          "syllables": [
+            {
+              "letters": "gan",
+              "tone": 3
+            },
+            {
+              "letters": "chu",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "materials": [],
+  "questions": [
+    {
+      "id": "new-vp-l20-676edc9dbe43",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-ca308936370a",
+      "readingId": "new-read-l20-09cc7970a8ab",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-676edc9dbe43",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "1",
+            "anchor": "閘機"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-ab9f4513fe41",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-338363a8354d",
+      "readingId": "new-read-l20-6c4d71530ae6",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-ab9f4513fe41",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "2",
+            "anchor": "綜合"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-f3365e090203",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-9efd198a926c",
+      "readingId": "new-read-l20-ba6fa53358af",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          5,
+          5
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-f3365e090203",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "3",
+            "anchor": "昌盛"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-1dfa7b36f6b6",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-e9c472b1ac37",
+      "readingId": "new-read-l20-e1a652dbc74c",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          2,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-1dfa7b36f6b6",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "4",
+            "anchor": "賦予"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-0d21afca263f",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-4cc6fbc32a18",
+      "readingId": "new-read-l20-f1244188876f",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-0d21afca263f",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "5",
+            "anchor": "便捷"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-04cde7e420e4",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-904599fcfa4c",
+      "readingId": "new-read-l20-1652c785c85a",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-04cde7e420e4",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "6",
+            "anchor": "共識"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-dd80f62d17d4",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-09aa422a7f63",
+      "readingId": "new-read-l20-bb4cb3cd3a32",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          3,
+          4,
+          5,
+          5
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-dd80f62d17d4",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "7",
+            "anchor": "繁榮昌盛"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-82b567079186",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-7365282f4e10",
+      "readingId": "new-read-l20-f519e9f04a47",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          3,
+          4,
+          3,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-82b567079186",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "8",
+            "anchor": "奮勇拼搏"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-26ef4d4ab303",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-730a6680e2b9",
+      "readingId": "new-read-l20-3bd0d2525018",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-26ef4d4ab303",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "9",
+            "anchor": "控制"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-032307c8a004",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-7e8c7b1d2c3e",
+      "readingId": "new-read-l20-0a7c094c37c1",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-032307c8a004",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "10",
+            "anchor": "融合"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-7f6ece82c02a",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-ac2f07c998ac",
+      "readingId": "new-read-l20-09a3f34cdba5",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-7f6ece82c02a",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "11",
+            "anchor": "駕駛"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-59786bd356d8",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-15aa4af3201d",
+      "readingId": "new-read-l20-0e4dd3815799",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-59786bd356d8",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "12",
+            "anchor": "快捷"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-dda88af5764b",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-98f742623eab",
+      "readingId": "new-read-l20-3f99e02a69c2",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          5
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-dda88af5764b",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "13",
+            "anchor": "論證"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l20-0b4d99c5ae28",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:20:跨越百年的京張鐵路"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l20-46ea32fa4851",
+      "readingId": "new-read-l20-f0101abe920a",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l20-0b4d99c5ae28",
+        "sourceIds": [
+          "vocab-new-l20"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l20",
+            "section": "字詞及普通話拼音",
+            "questionNo": "14",
+            "anchor": "感觸"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    }
+  ]
+}

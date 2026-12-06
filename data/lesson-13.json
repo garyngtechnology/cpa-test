@@ -1,0 +1,1288 @@
+{
+  "schemaVersion": "cpa-runtime-bank/2",
+  "bankId": "cpa-new-vocabulary-lesson-13",
+  "bankVersion": "0.1-l13.r1",
+  "sourceRevision": "new-photos-2026-12-06",
+  "enabledForProduction": false,
+  "authoritativeTeacherKey": false,
+  "availableQuestionCount": 36,
+  "courses": [
+    {
+      "key": "lesson:13:詹天佑",
+      "number": "13",
+      "title": "詹天佑",
+      "conflict": false,
+      "refs": [
+        {
+          "namespace": "numeric-vocabulary",
+          "number": "13",
+          "title": "詹天佑"
+        }
+      ]
+    }
+  ],
+  "sourceCatalog": [
+    {
+      "id": "vocab-new-l13"
+    }
+  ],
+  "lexemes": [
+    {
+      "id": "new-lex-l13-acc7aa9084a7",
+      "hanzi": "阻撓",
+      "readings": [
+        {
+          "id": "new-read-l13-fd2af5ae9834",
+          "syllables": [
+            {
+              "letters": "zu",
+              "tone": 3
+            },
+            {
+              "letters": "nao",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-a1e4fb0645db",
+      "hanzi": "要挾",
+      "readings": [
+        {
+          "id": "new-read-l13-ec10fba42a96",
+          "syllables": [
+            {
+              "letters": "yao",
+              "tone": 1
+            },
+            {
+              "letters": "xie",
+              "tone": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-125b7a586857",
+      "hanzi": "輕蔑",
+      "readings": [
+        {
+          "id": "new-read-l13-724f7429ce75",
+          "syllables": [
+            {
+              "letters": "qing",
+              "tone": 1
+            },
+            {
+              "letters": "mie",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-4f7051b383e8",
+      "hanzi": "山澗",
+      "readings": [
+        {
+          "id": "new-read-l13-08742ff622f7",
+          "syllables": [
+            {
+              "letters": "shan",
+              "tone": 1
+            },
+            {
+              "letters": "jian",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-b81dbc557dc9",
+      "hanzi": "陡峭",
+      "readings": [
+        {
+          "id": "new-read-l13-ea30a37afc89",
+          "syllables": [
+            {
+              "letters": "dou",
+              "tone": 3
+            },
+            {
+              "letters": "qiao",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-a5ff4e1c2d9f",
+      "hanzi": "陡坡",
+      "readings": [
+        {
+          "id": "new-read-l13-3ad69eb8346b",
+          "syllables": [
+            {
+              "letters": "dou",
+              "tone": 3
+            },
+            {
+              "letters": "po",
+              "tone": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-18b2c15769b6",
+      "hanzi": "經緯",
+      "readings": [
+        {
+          "id": "new-read-l13-e7c814ced562",
+          "syllables": [
+            {
+              "letters": "jing",
+              "tone": 1
+            },
+            {
+              "letters": "wei",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-622210bc83f2",
+      "hanzi": "招惹",
+      "readings": [
+        {
+          "id": "new-read-l13-6a3a27ff39f0",
+          "syllables": [
+            {
+              "letters": "zhao",
+              "tone": 1
+            },
+            {
+              "letters": "re",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-d97970f1176b",
+      "hanzi": "譏笑",
+      "readings": [
+        {
+          "id": "new-read-l13-bd5a356e43b7",
+          "syllables": [
+            {
+              "letters": "ji",
+              "tone": 1
+            },
+            {
+              "letters": "xiao",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-5c969d16a184",
+      "hanzi": "水桶",
+      "readings": [
+        {
+          "id": "new-read-l13-d163b0ab61cd",
+          "syllables": [
+            {
+              "letters": "shui",
+              "tone": 3
+            },
+            {
+              "letters": "tong",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-b9139b82e5b9",
+      "hanzi": "藐視",
+      "readings": [
+        {
+          "id": "new-read-l13-30ea0eb028ea",
+          "syllables": [
+            {
+              "letters": "miao",
+              "tone": 3
+            },
+            {
+              "letters": "shi",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-d44d90cd2922",
+      "hanzi": "轟動",
+      "readings": [
+        {
+          "id": "new-read-l13-16261bbb2482",
+          "syllables": [
+            {
+              "letters": "hong",
+              "tone": 1
+            },
+            {
+              "letters": "dong",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-deda7ca8fb57",
+      "hanzi": "高山深澗",
+      "readings": [
+        {
+          "id": "new-read-l13-c6f9952ca8af",
+          "syllables": [
+            {
+              "letters": "gao",
+              "tone": 1
+            },
+            {
+              "letters": "shan",
+              "tone": 1
+            },
+            {
+              "letters": "shen",
+              "tone": 1
+            },
+            {
+              "letters": "jian",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-8dae50de7070",
+      "hanzi": "懸崖峭壁",
+      "readings": [
+        {
+          "id": "new-read-l13-339b4fa1ab24",
+          "syllables": [
+            {
+              "letters": "xuan",
+              "tone": 2
+            },
+            {
+              "letters": "ya",
+              "tone": 2
+            },
+            {
+              "letters": "qiao",
+              "tone": 4
+            },
+            {
+              "letters": "bi",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-5c5fe2e85347",
+      "hanzi": "勘測",
+      "readings": [
+        {
+          "id": "new-read-l13-ccc49ec230cd",
+          "syllables": [
+            {
+              "letters": "kan",
+              "tone": 1
+            },
+            {
+              "letters": "ce",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-8fe840d9db46",
+      "hanzi": "精密",
+      "readings": [
+        {
+          "id": "new-read-l13-4a06a148ea65",
+          "syllables": [
+            {
+              "letters": "jing",
+              "tone": 1
+            },
+            {
+              "letters": "mi",
+              "tone": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-381f22711bfe",
+      "hanzi": "竣工",
+      "readings": [
+        {
+          "id": "new-read-l13-27efd7b14802",
+          "syllables": [
+            {
+              "letters": "jun",
+              "tone": 4
+            },
+            {
+              "letters": "gong",
+              "tone": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-lex-l13-96bca5e76575",
+      "hanzi": "讚歎不已",
+      "readings": [
+        {
+          "id": "new-read-l13-36adc269aabf",
+          "syllables": [
+            {
+              "letters": "zan",
+              "tone": 4
+            },
+            {
+              "letters": "tan",
+              "tone": 4
+            },
+            {
+              "letters": "bu",
+              "tone": 4
+            },
+            {
+              "letters": "yi",
+              "tone": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "materials": [],
+  "questions": [
+    {
+      "id": "new-vp-l13-006e79f013b7",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-acc7aa9084a7",
+      "readingId": "new-read-l13-fd2af5ae9834",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          2,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-006e79f013b7",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "1",
+            "anchor": "阻撓"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-ab7c2e7a4684",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-a1e4fb0645db",
+      "readingId": "new-read-l13-ec10fba42a96",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-ab7c2e7a4684",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "2",
+            "anchor": "要挾"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-9398e7d5e00a",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-125b7a586857",
+      "readingId": "new-read-l13-724f7429ce75",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-9398e7d5e00a",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "3",
+            "anchor": "輕蔑"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-a2fd1a14e51b",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-4f7051b383e8",
+      "readingId": "new-read-l13-08742ff622f7",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-a2fd1a14e51b",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "4",
+            "anchor": "山澗"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-1b8c124e005d",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-b81dbc557dc9",
+      "readingId": "new-read-l13-ea30a37afc89",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-1b8c124e005d",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "5",
+            "anchor": "陡峭"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-68b8a5fe831a",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-a5ff4e1c2d9f",
+      "readingId": "new-read-l13-3ad69eb8346b",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-68b8a5fe831a",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "6",
+            "anchor": "陡坡"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-222f58544721",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-18b2c15769b6",
+      "readingId": "new-read-l13-e7c814ced562",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-222f58544721",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "7",
+            "anchor": "經緯"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-eddacbcc06bd",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-622210bc83f2",
+      "readingId": "new-read-l13-6a3a27ff39f0",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-eddacbcc06bd",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "8",
+            "anchor": "招惹"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-43d284eedb5d",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-d97970f1176b",
+      "readingId": "new-read-l13-bd5a356e43b7",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          2,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-43d284eedb5d",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "9",
+            "anchor": "譏笑"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-ff7bbb63621d",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-5c969d16a184",
+      "readingId": "new-read-l13-d163b0ab61cd",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-ff7bbb63621d",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "10",
+            "anchor": "水桶"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-e5212031f83e",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-b9139b82e5b9",
+      "readingId": "new-read-l13-30ea0eb028ea",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          3
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-e5212031f83e",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "11",
+            "anchor": "藐視"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-ff078ca4e8e0",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-d44d90cd2922",
+      "readingId": "new-read-l13-16261bbb2482",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-ff078ca4e8e0",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "12",
+            "anchor": "轟動"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-43644c123c15",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-deda7ca8fb57",
+      "readingId": "new-read-l13-c6f9952ca8af",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          3,
+          4,
+          4,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-43644c123c15",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "13",
+            "anchor": "高山深澗"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-2f0f3a6bdacf",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-8dae50de7070",
+      "readingId": "new-read-l13-339b4fa1ab24",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          4,
+          2,
+          4,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-2f0f3a6bdacf",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "14",
+            "anchor": "懸崖峭壁"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-9a18ef00aadc",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-5c5fe2e85347",
+      "readingId": "new-read-l13-ccc49ec230cd",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-9a18ef00aadc",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "15",
+            "anchor": "勘測"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-974bee58a690",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-8fe840d9db46",
+      "readingId": "new-read-l13-4a06a148ea65",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          4,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-974bee58a690",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "16",
+            "anchor": "精密"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-e934e129bd05",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-381f22711bfe",
+      "readingId": "new-read-l13-27efd7b14802",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 2,
+        "pinyinLengths": [
+          3,
+          4
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-e934e129bd05",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "17",
+            "anchor": "竣工"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    },
+    {
+      "id": "new-vp-l13-45dd9a2fec0b",
+      "sourceType": "bidirectional_pinyin",
+      "section": "vocabulary",
+      "courseKeys": [
+        "lesson:13:詹天佑"
+      ],
+      "kind": "vocabulary",
+      "prompt": "依所選課次指定字詞，按相應練習方向作答。",
+      "expected": null,
+      "autoScorable": true,
+      "referenceCandidates": [],
+      "sample": "",
+      "lexemeId": "new-lex-l13-96bca5e76575",
+      "readingId": "new-read-l13-36adc269aabf",
+      "entry": null,
+      "materialIds": [],
+      "relation": null,
+      "options": [],
+      "correctOptionId": null,
+      "sourceOptions": [],
+      "completionTemplate": null,
+      "input": {
+        "structure": "bidirectional",
+        "hanziLength": 4,
+        "pinyinLengths": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "trace": {
+        "recordId": "new-vp-l13-45dd9a2fec0b",
+        "sourceIds": [
+          "vocab-new-l13"
+        ],
+        "locations": [
+          {
+            "sourceId": "vocab-new-l13",
+            "section": "字詞及普通話拼音",
+            "questionNo": "18",
+            "anchor": "讚歎不已"
+          }
+        ],
+        "answerStatus": "inferred",
+        "remarks": [],
+        "origin": "image-handwriting-transcription",
+        "choiceOrigin": null
+      }
+    }
+  ]
+}
